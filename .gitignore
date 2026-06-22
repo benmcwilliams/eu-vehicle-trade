@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.venv/
+venv/
+
+# Local scratch material and superseded generated files
+/work/
+/outputs/
+
+# Matplotlib and inspection artefacts
+fontlist-*.json
+*.inspect.ndjson
